@@ -1,0 +1,33 @@
+<div class="bg-dark text-white" style="padding-bottom: 2%">
+        <div class="row row-cols-3" style="margin: 0%">
+            <div class="col-3"></div>
+            <div class="col-6">
+    
+                <img src="assets/CabreraArms.png" style="height: 150px; display: block; margin: auto; margin-top: 25px">
+    
+                <header style="text-align: center; margin-top: 25px;">
+                <h1>PRODUCTS</h1>
+                </header>
+
+                <table class="table table-striped table-dark table-bordered">
+                    <tr>
+                        <th scope="col">#</th>
+                        <th scope="col">Name</th>
+                        <th scope="col">Price</th>
+                        <th scope="col"></th>
+                    </tr>
+                    <tr *ngFor = "let product of products">
+                        <th scope="row">{{product.id}}</th>
+                        <td>{{product.name}}</td>
+                        <td>&#8369;{{product.price}}</td>
+                        <td>
+                            <a [routerLink] = "['/product-details', product.id]">View Details</a>
+                        </td>
+                    </tr>
+                </table>
+        
+            </div>
+            <div class="col-3"></div>
+        </div>
+    </div>
+    

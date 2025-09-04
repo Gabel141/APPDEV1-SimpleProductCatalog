@@ -1,0 +1,9 @@
+table th {
+    text-align: center
+}
+td a {
+    background-color: inherit;
+    color: white;
+    padding: auto;
+    display: block;
+}

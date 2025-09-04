@@ -1,0 +1,30 @@
+<div class="bg-dark text-white" style="padding-bottom: 300px;">
+
+    <div class="row row-cols-3" style="margin: 0%;">
+
+    <div class="col"></div>
+
+    <div class="col">
+ 
+        <img src="assets/CabreraArms.png" style="height: 150px; display: block; margin: auto; margin-top: 25px">
+
+        <div *ngIf = "product">
+            <h2 class="mb-3" style="text-align: center; margin-top: 2%;">{{product.name}}</h2>
+                <ul class = "list-group mb-4">
+                    <li class = "list-group-item">ID: {{product.id}}</li>
+                    <li class = "list-group-item">Name: {{product.name}}</li>
+                    <li class = "list-group-item">Type: {{product.type}}</li>
+                    <li class = "list-group-item">Price: &#8369;{{product.price}}</li>
+                    <li class = "list-group-item">Brand: {{product.brand}}</li>
+                </ul>
+        </div>
+
+        <button type="button" class="btn btn-outline-light" style="margin: 0%;"><a routerLink="/product-list">Back to Product List</a></button>
+
+    </div>  
+
+    <div class="col"></div>
+
+    </div>
+
+</div>
